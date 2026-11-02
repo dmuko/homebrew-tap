@@ -1,6 +1,6 @@
 cask "dmucode" do
-  version "0.6.1"
-  sha256 "6c45d456b09e0746354a3764a2688ebbeaccc9800543a15c2023dc9bc722550e"
+  version "0.7.0"
+  sha256 "53ba61194280557159c8b0cc50ddb051485db43127c629047417f7890fbbaef0"
 
   url "https://github.com/dmuko/dmucode/releases/download/v#{version}/dmucode-#{version}.dmg"
   name "dmucode"
