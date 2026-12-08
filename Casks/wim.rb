@@ -1,6 +1,6 @@
 cask "wim" do
-  version "1.0.24.1"
-  sha256 "f0f1a4eebb97148e9f74ba245b1a918f81dae3154c359f125c317d2d3c54d2ab"
+  version "1.0.26.1"
+  sha256 "0078eae244336578fe3b4dbbe348f10cc25e9383381f99124ff50b0747e09e6e"
 
   url "https://github.com/dmuko/Wim/releases/download/wim-#{version}/Wim-#{version}.dmg"
   name "Wim"
